@@ -10,6 +10,27 @@ import southParkBanner from './assets/images/southpark_banner_1790121348320.jpg'
 
 const MEDIA_CATALOG: MediaItem[] = [
   {
+    id: 'avengers-doomsday',
+    title: 'Avengers: Doomsday',
+    displayTitle: 'AVENGERS: DOOMSDAY',
+    emoji: '🛡️',
+    badge: '4K UHD',
+    bannerPortalText: '✨ EXCLUSIVE AVENGERS: DOOMSDAY WATCH PORTAL ✨',
+    subtitle: 'Avengers: Doomsday (2026) · Marvel Studios · 4K IMAX Master',
+    avatarUrl: 'https://i.postimg.cc/cCjFTCtS/images.webp',
+    previewUrl: 'https://i.postimg.cc/BvsMmdbq/images.webp',
+    boxsetBadge: 'Full Movie · IMAX Edition',
+    hdrBadge: '4K DOLBY VISION',
+    watchButtonText: 'WATCH MOVIE (4K / 1080P)',
+    fileSize: '~ 14.2 GB Master',
+    rating: '4.9 / 5',
+    year: '2026',
+    directorOrStudio: 'Marvel Studios',
+    resolution: '4K UHD',
+    description: 'Get instant bufferless streaming access to Avengers: Doomsday in stunning 4K UHD and 1080p HD.',
+    redirectUrl: 'https://apptrck.org/cl/i/pqxo2n',
+  },
+  {
     id: 'love-island-aus-s8',
     title: 'Love Island AUS S8',
     displayTitle: 'LOVE ISLAND AUSTRALIA',
@@ -75,7 +96,7 @@ const MEDIA_CATALOG: MediaItem[] = [
 ];
 
 export default function App() {
-  const [selectedItemId, setSelectedItemId] = useState<string>('love-island-aus-s8');
+  const [selectedItemId, setSelectedItemId] = useState<string>('avengers-doomsday');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [isSyncModalOpen, setIsSyncModalOpen] = useState(false);
 
